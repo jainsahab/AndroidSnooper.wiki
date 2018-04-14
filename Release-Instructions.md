@@ -5,4 +5,4 @@
 * run `./gradlew uploadArchives` to generate and push the artifacts to maven staging repo.
 * Navigate to Nexus Repository Manager and promote your build.
 
-Reference: [http://www.sonatype.org/nexus/2015/04/28/how-to-publish-your-open-source-library-to-maven-central/](http://www.sonatype.org/nexus/2015/04/28/how-to-publish-your-open-source-library-to-maven-central/)
+Reference: [http://central.sonatype.org/pages/releasing-the-deployment.html](http://central.sonatype.org/pages/releasing-the-deployment.html)
